@@ -45,7 +45,7 @@ latest_posts:
   }
 </style>
 
-Hello, I'm Zhanda Chen! I'm a nanoscientist interested in My research lies at the nexus of polymer synthesis, advanced materials development, electrochemistry, and top-down nanofabrication techniques with a broad focus on bridging fundamental aspects of block copolymer self-assembly with the functionality of solid-state materials to create hierarchically structured hybrid materials across multiple length scales (nanometers to microns).
+Hello, I'm Zhanda Chen! I'm a nanoscientist interested in building functional mesostructured materials to address challenges associated with energy storage & conversion, and sustainability technologies. My research lies at the nexus of polymer synthesis, advanced materials development, electrochemistry, and top-down nanofabrication techniques with a broad focus on bridging fundamental aspects of block copolymer self-assembly with the functionality of solid-state materials to create hierarchically structured hybrid materials across multiple length scales (nanometers to microns).
 
 Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 
