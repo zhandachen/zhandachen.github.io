@@ -43,12 +43,21 @@ latest_posts:
     display: block;
     white-space: nowrap;
   }
+  /* Align all biography paragraphs */
+  @media (min-width: 576px) {
+    .profile + .clearfix {
+      display: flow-root;
+    }
+
+    .profile + .clearfix + h2 {
+      clear: both;
+    }
+  }
 </style>
 
 Hello, I'm Zhanda Chen! I'm a nanoscientist interested in building functional mesostructured materials to address challenges associated with energy storage & conversion, and sustainability technologies. My research lies at the nexus of polymer synthesis, advanced materials development, electrochemistry, and top-down nanofabrication techniques with a broad focus on bridging fundamental aspects of block copolymer self-assembly with the functionality of solid-state materials to create hierarchically-structured hybrid materials across broad characteristic length scales (nanoscopic to macroscopic).
 
-I am currently a 3rd-year Ph.D. student at UMass Amherst Polymer Science and Engineering in the lab of [Prof. James Watkins](https://websites.umass.edu/watkinsgroup/james-j-watkins/), where I lead research efforts to discover and develop complex polymer architectures (e.g., ABC brush terpolymers) endowed with diverse structural features and independently tunable periodicities to furnish a versatile platform for the design of next-generation multifunctional architected materials with levels of hierarchy reminiscent of naturally occurring biological structures.   
-with both subnanometre atomic and nanoscale features as well as the interplay between  Prior to UMass PSE, I earned my B.S.E. in Biomedical Engineering from Case Western Reserve University advised by [Prof. Lydia Kisley](https://www.kisleylab.science/about-lydia).
+I am currently a 3rd-year Ph.D. student at UMass Amherst Polymer Science and Engineering in the lab of [Prof. James Watkins](https://websites.umass.edu/watkinsgroup/james-j-watkins/), where I lead research efforts to discover and develop complex polymer architectures (e.g., ABC brush terpolymers) endowed with diverse structural features and independently tunable periodicities to furnish a versatile platform for the design of next-generation multifunctional architected materials with levels of hierarchy reminiscent of biological systems. Prior to UMass PSE, I earned my B.S.E. in Biomedical Engineering from Case Western Reserve University advised by [Prof. Lydia Kisley](https://www.kisleylab.science/about-lydia).
 
 advanced processing techniques 
 
