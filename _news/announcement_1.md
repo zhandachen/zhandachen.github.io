@@ -5,4 +5,6 @@ inline: true
 related_posts: false
 ---
 
-Attended <strong>MIT Polymer Day 2026</strong> and presented a poster on employing ABC bottlebrush terpolymers to structure-direct diverse mesostructured materials (silica, carbon) from a single synthetic system. Check out the poster <a href="/assets/pdf/20260429_MITPolymerDay_Spring2026_Poster_ChenZ.pdf" target="_blank" rel="noopener noreferrer">here</a>!
+Attended <strong>MIT Polymer Day 2026</strong> and presented a poster on employing ABC bottlebrush terpolymers to structure-direct diverse mesostructured materials (silica, carbon) from a single synthetic system.
+
+{% include news-buttons.liquid poster="20260429_MITPolymerDay_Spring2026_Poster_ChenZ.pdf" %}

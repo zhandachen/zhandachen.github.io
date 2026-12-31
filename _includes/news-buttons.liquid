@@ -1,0 +1,40 @@
+{% comment %}
+  Put each PDF in assets/pdf/ and pass its filename as abstract, poster, or slides.
+  Each button becomes a link on the first build that includes its file.
+{% endcomment %}
+{% assign file_paths = site.static_files | map: 'path' %}
+{% assign kinds = 'abstract,poster,slides' | split: ',' %}
+{% assign month = page.date | date: '%B %Y' %}
+{% assign pending_label = null %}
+<div class="news-buttons">
+  <link rel="stylesheet" href="{{ '/assets/css/news-buttons.css' | relative_url }}">
+  {% for kind in kinds %}
+    {% if include[kind] %}
+      {% assign path = include[kind] | prepend: '/assets/pdf/' %}
+      {% assign label = kind | capitalize %}
+      {% if file_paths contains path %}
+        <a
+          class="news-button news-button-{{ kind }}"
+          href="{{ path | relative_url | escape }}"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="{{ label }} for {{ month }} (PDF, opens in a new tab)"
+        >
+          {{- label -}}
+        </a>
+      {% else %}
+        {% if pending_label %}
+          {% assign pending_label = 'PDFs' %}
+        {% else %}
+          {% assign pending_label = label %}
+        {% endif %}
+        <button type="button" class="news-button news-button-{{ kind }}" disabled aria-label="{{ label }} for {{ month }} (PDF coming soon)">
+          {{ label }}
+        </button>
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+  {% if pending_label %}
+    <small>{{ pending_label }} coming soon</small>
+  {% endif %}
+</div>
