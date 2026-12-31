@@ -9,9 +9,8 @@ profile:
   image: profile_pic_cropped_v1.jpeg
   image_circular: true # crops the image to make it circular
   more_info: >
-    <p>**Email:** <u>zhandachen AT umass DOT edu<u></p>
-    <p>120 Governors Dr</p>
-    <p>Amherst, MA 01002</p>
+    <p>Email (zhandachen[at]umass.edu)</p>
+    <p>120 Governors Dr, Amherst, MA 01002</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
