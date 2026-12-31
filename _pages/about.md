@@ -9,7 +9,7 @@ profile:
   image: profile_pic_cropped_v1.jpeg
   image_circular: true # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
+    <p>**Email:** <u>zhandachen AT umass DOT edu<u></p>
     <p>123 your address street</p>
     <p>Your City, State 12345</p>
 
