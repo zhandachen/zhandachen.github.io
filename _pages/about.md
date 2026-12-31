@@ -44,6 +44,9 @@ latest_posts:
     white-space: nowrap;
   }
 </style>
+
+Hello, I'm Zhanda Chen! I'm a nanoscientist interested in My research lies at the nexus of polymer synthesis, advanced materials development, electrochemistry, and top-down nanofabrication techniques with a broad focus on bridging fundamental aspects of block copolymer self-assembly with the functionality of solid-state materials to create hierarchically structured hybrid materials across multiple length scales (nanometers to microns).
+
 Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 
 Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
