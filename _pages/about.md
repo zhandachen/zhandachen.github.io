@@ -6,7 +6,7 @@ subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: Profile Picture for Github Academic Website.jpeg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>555 your office number</p>
