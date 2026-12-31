@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2015-10-22 15:59:00-0400
+date: 2026-05-06 15:59:00-0400
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement.
+Attended <strong>MIT Polymer Day 2026</strong> and presented a poster on employing ABC bottlebrush terpolymers to structure-direct diverse mesostructured materials (silica, carbon) from a single synthetic system. Check out the poster here!
