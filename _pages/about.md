@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD Candidate, Department of Polymer Science and Engineering, UMass Amherst
+subtitle: PhD Candidate in Polymer Science and Engineering, UMass Amherst
 
 profile:
   align: left
