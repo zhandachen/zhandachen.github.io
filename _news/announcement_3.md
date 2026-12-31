@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2016-01-15 07:59:00-0400
+date: 2026-12-04 07:59:00-0400
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement with Markdown emoji! :sparkles: :smile:
+Presented a talk at the <b>2026 Materials Research Society Fall Meeting<b> in Boston on using the supramolecular self-assembly of ABC bottlebrush block terpolymer/linear block copolymer blends to fabricate trimodal hierarchical porous carbons for supercapacitors! It's always a pleasure to keep abreast of the latest work, receive feedback on our ongoing projects, as well as catch up with old friends and make new connections.😄 
