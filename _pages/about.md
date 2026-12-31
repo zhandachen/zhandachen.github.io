@@ -8,10 +8,10 @@ profile:
   align: left
   image: profile_pic_cropped_v1.jpeg
   image_circular: true # crops the image to make it circular
-  more_info: >
-    <p>Email (zhandachen[at]umass.edu)</p>
+more_info: >
+    <p><a href="mailto:zhandachen@umass.edu">Email (zhandachen[at]umass.edu)</a></p>
     <p>120 Governors Dr, Amherst, MA 01002</p>
-
+    
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
