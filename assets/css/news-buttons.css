@@ -7,16 +7,15 @@
 }
 
 .news-button-abstract {
-  --button-bg: #337ab7;
+  --button-bg: rgb(50, 136, 189);
 }
 
 .news-button-poster {
-  --button-bg: #5bc0de;
-  --button-fg: #103947;
+  --button-bg: rgb(128, 205, 193);
 }
 
 .news-button-slides {
-  --button-bg: #717171;
+  --button-bg: rgb(77, 77, 77);
 }
 
 .news-buttons .news-button,
@@ -27,7 +26,7 @@
   border: 0;
   border-radius: 0.25rem;
   background: var(--button-bg);
-  color: var(--button-fg, white);
+  color: white;
   font: inherit;
   font-size: 0.8125rem;
   font-weight: 700;
@@ -46,9 +45,8 @@
 
 .news-buttons button:disabled {
   cursor: not-allowed;
-  background: color-mix(in srgb, var(--button-bg) 15%, var(--global-bg-color));
-  color: color-mix(in srgb, var(--button-bg) 55%, var(--global-text-color));
-  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--button-bg) 45%, transparent);
+  opacity: 1;
+  -webkit-text-fill-color: currentColor;
 }
 
 .news-buttons small {
