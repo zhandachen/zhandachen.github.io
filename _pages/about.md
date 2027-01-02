@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: PhD Candidate in Polymer Science and Engineering, UMass Amherst
 
@@ -11,7 +11,7 @@ profile:
   more_info: >
     <p><a href="mailto:zhandachen@umass.edu">Email (zhandachen[at]umass.edu)</a></p>
     <p>120 Governors Dr, Amherst, MA 01002</p>
-    
+
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
@@ -25,6 +25,7 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
+
 <style>
   /* Bold full name */
   h1.post-title {
